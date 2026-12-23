@@ -1,57 +1,46 @@
-<div style="display: flex; align-items: center; font-size: 25px; justify-content: space-around;">
-  <img src="assets/images/flutter_installer_logo.png" width="150px" />
+<div align="center">
+  <img src="assets/images/flutter_installer_logo.png" width="130px" alt="Flutter Installer Logo" />
   <h1>Flutter Installer</h1>
+  <p>A lightweight, cross-platform GUI installer for setting up a complete Flutter development environment on <strong>Windows</strong>, <strong>Linux</strong>, and <strong>macOS</strong>.</p>
 </div>
 
-Flutter Installer is an installer for Flutter built with Flutter 💙😎✌
-
-> Flutter and the related logo are trademarks of Google LLC. We are not endorsed by or affiliated with Google LLC.
+---
 
 ## Features
 
-- Install Flutter using a GUI interface, helpful for beginners and experts
-- Install software required by Flutter, so it is an all-in-one solution
-- Built using Flutter 💙
-- Beautiful UI ✨
-- Support for Dark mode 👀
-- Supports 3 Platforms:
-  - Windows
-  - macOS
-  - Linux
+- **Two Installation Modes:**
+  - **Online Mode:** Automatically fetches and installs the latest **Flutter Stable** release along with essential development tools.
+  - **Local Folder (Offline) Mode:** Browse and select a local folder containing pre-downloaded SDKs/installers (Flutter archive, JDK, Android CLI Tools, VS Code, Git) and install them silently without internet access.
+- **Lightweight Dev Setup:**
+  - Installs **Android SDK Command-Line Tools** (`platform-tools`, `platforms;android-35`, `build-tools;35.0.0`) with automatic license acceptance instead of requiring a heavy full IDE download.
+  - Installs **Java JDK (LTS)**, **VS Code**, and **Git** automatically.
+  - Optional full **Android Studio** and **IntelliJ IDEA** support.
+- **Cross-Platform Support:**
+  - **Windows** (10/11)
+  - **Linux** (Ubuntu/Debian, Fedora, Arch)
+  - **macOS** (Apple Silicon & Intel)
+- **Clean UI & Dark Mode:** Built with Flutter.
 
-![github_social_preview]
+---
 
-## Wanna do it the quick way? We have binaries built!
+## Building from Source
 
-> ### Step 1: Go to [Latest Release](https://github.com/YazeedAlKhalaf/Flutter_Installer/releases/latest)
->
-> ### Step: 2 Download the binary that corresponds to your OS
->
-> ### Step 3: Run It!
->
-> #### For Windows, just double click the `Flutter Installer.exe`
->
-> #### For Linux, just double click `Flutter Installer`
->
-> #### For macOS, just copy the `Flutter Installer.app` package to applications and start using it. requires `brew`
+### Prerequisites
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) (`stable` channel)
+- Platform build tools (Visual Studio on Windows, `clang`/`cmake`/`ninja`/`libgtk-3-dev` on Linux, Xcode on macOS)
 
-## Requirements to build project:
+### Steps
+```bash
+git clone https://github.com/vec8s/Flutter-Installer.git
+cd Flutter-Installer
+flutter pub get
+flutter run
+```
 
-`Flutter` obviously 🚀
-
-**You need to be on Flutter dev channel**
-
-## Wanna Contribute? 🚀
-
-You can contribute by doing one of the following:
-
-- Starring the repository ⭐
-- Forking the repository 🍴
-- Creating an Issue ❌
-- Creating a Pull Request ✔
+---
 
 ## License
 
-This project is licensed under an MIT license 🚀
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-[github_social_preview]: assets/misc/github_social_preview_FULL.png
+> Flutter and the related logo are trademarks of Google LLC. This project is not endorsed by or affiliated with Google LLC.
